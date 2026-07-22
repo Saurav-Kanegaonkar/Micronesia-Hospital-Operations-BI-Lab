@@ -1,0 +1,26 @@
+{
+  "row_counts": {
+    "appointments": 2100,
+    "bi_requests": 620,
+    "claims": 2200,
+    "daily_census": 1460,
+    "departments": 6,
+    "encounters": 2600
+  },
+  "metrics": {
+    "avg_los": 3.3543749999999997,
+    "max_occupancy": 87.9,
+    "no_show_rate": 15.651515151515152,
+    "denial_rate": 13.40353982300885,
+    "billed_total": 23182718.97,
+    "avg_turnaround": 7.026428571428572,
+    "self_serve": 67.81142857142858,
+    "total_rows": 8986,
+    "quality_issues": 0
+  },
+  "images": [
+    "docs/images/throughput_los_occupancy.png",
+    "docs/images/revenue_cycle_denial_pressure.png",
+    "docs/images/access_flow_referral_risk.png"
+  ]
+}

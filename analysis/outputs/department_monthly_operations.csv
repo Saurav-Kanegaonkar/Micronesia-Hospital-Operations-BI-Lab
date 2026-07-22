@@ -1,0 +1,49 @@
+month,department_id,department,service_line,encounters,avg_los_days,readmission_rate_pct,avg_case_cost_usd
+2025-01,CARD,Cardiology,Specialty,23,2.75,4.3,7153.08
+2025-01,ED,Emergency Department,Emergency,96,0.32,6.3,3720.85
+2025-01,ICU,Intensive Care,Critical Care,36,7.44,5.6,13530.11
+2025-01,MED,Medical Surgical,Inpatient,92,3.73,13.0,8662.36
+2025-02,CARD,Cardiology,Specialty,13,2.25,0.0,6056.4
+2025-02,ED,Emergency Department,Emergency,84,0.37,7.1,3819.16
+2025-02,ICU,Intensive Care,Critical Care,24,6.58,20.8,12725.19
+2025-02,MED,Medical Surgical,Inpatient,71,3.8,5.6,8536.42
+2025-03,CARD,Cardiology,Specialty,23,3.58,4.3,8448.73
+2025-03,ED,Emergency Department,Emergency,91,0.37,6.6,3687.73
+2025-03,ICU,Intensive Care,Critical Care,28,5.11,10.7,10754.9
+2025-03,MED,Medical Surgical,Inpatient,84,4.13,6.0,9106.74
+2025-04,CARD,Cardiology,Specialty,19,2.38,5.3,6792.03
+2025-04,ED,Emergency Department,Emergency,92,0.36,6.5,3642.09
+2025-04,ICU,Intensive Care,Critical Care,33,6.48,12.1,12502.12
+2025-04,MED,Medical Surgical,Inpatient,76,4.33,11.8,9367.39
+2025-05,CARD,Cardiology,Specialty,28,2.65,7.1,6864.79
+2025-05,ED,Emergency Department,Emergency,87,0.38,5.7,3550.8
+2025-05,ICU,Intensive Care,Critical Care,25,5.79,8.0,11395.83
+2025-05,MED,Medical Surgical,Inpatient,75,4.72,10.7,9922.19
+2025-06,CARD,Cardiology,Specialty,22,2.78,4.5,7119.46
+2025-06,ED,Emergency Department,Emergency,90,0.38,5.6,3587.72
+2025-06,ICU,Intensive Care,Critical Care,25,6.14,16.0,11945.99
+2025-06,MED,Medical Surgical,Inpatient,59,4.32,5.1,9445.02
+2025-07,CARD,Cardiology,Specialty,18,2.54,16.7,6653.98
+2025-07,ED,Emergency Department,Emergency,72,0.37,8.3,3602.45
+2025-07,ICU,Intensive Care,Critical Care,24,6.09,4.2,11713.56
+2025-07,MED,Medical Surgical,Inpatient,102,3.84,4.9,8587.75
+2025-08,CARD,Cardiology,Specialty,16,3.23,0.0,7510.03
+2025-08,ED,Emergency Department,Emergency,99,0.38,9.1,3743.08
+2025-08,ICU,Intensive Care,Critical Care,23,6.01,8.7,11981.38
+2025-08,MED,Medical Surgical,Inpatient,81,4.01,8.6,9063.61
+2025-09,CARD,Cardiology,Specialty,30,2.5,6.7,6525.63
+2025-09,ED,Emergency Department,Emergency,97,0.35,2.1,3756.46
+2025-09,ICU,Intensive Care,Critical Care,27,6.15,3.7,12011.39
+2025-09,MED,Medical Surgical,Inpatient,79,4.08,5.1,8971.35
+2025-10,CARD,Cardiology,Specialty,23,2.76,4.3,6815.26
+2025-10,ED,Emergency Department,Emergency,81,0.35,3.7,3491.71
+2025-10,ICU,Intensive Care,Critical Care,24,6.76,4.2,12753.27
+2025-10,MED,Medical Surgical,Inpatient,75,4.33,10.7,9307.15
+2025-11,CARD,Cardiology,Specialty,30,2.33,6.7,6535.93
+2025-11,ED,Emergency Department,Emergency,84,0.36,9.5,3620.17
+2025-11,ICU,Intensive Care,Critical Care,34,5.92,11.8,11574.26
+2025-11,MED,Medical Surgical,Inpatient,70,4.16,5.7,9232.81
+2025-12,CARD,Cardiology,Specialty,23,2.06,4.3,6061.64
+2025-12,ED,Emergency Department,Emergency,94,0.43,5.3,3669.16
+2025-12,ICU,Intensive Care,Critical Care,26,6.54,11.5,12438.29
+2025-12,MED,Medical Surgical,Inpatient,72,4.32,5.6,9437.78

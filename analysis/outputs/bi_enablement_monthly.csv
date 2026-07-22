@@ -1,0 +1,281 @@
+month,stakeholder_team,request_type,request_count,avg_turnaround_days,avg_self_serve_adoption_pct,training_completion_pct
+2025-01-01,Access,Ad hoc analysis,6,7.0,71.5,50.0
+2025-01-01,Access,Data quality,3,3.3,81.7,66.7
+2025-01-01,Access,Metric definition,1,6.0,70.3,0.0
+2025-01-01,Access,New view,1,9.0,78.3,0.0
+2025-01-01,Executive,Ad hoc analysis,1,4.0,92.2,0.0
+2025-01-01,Executive,Metric definition,1,1.0,76.3,0.0
+2025-01-01,Executive,New view,2,3.0,89.6,0.0
+2025-01-01,Finance,Ad hoc analysis,7,7.3,69.8,100.0
+2025-01-01,Finance,Data quality,2,6.5,64.3,50.0
+2025-01-01,Finance,New view,3,6.7,69.2,100.0
+2025-01-01,Finance,Training,2,6.5,62.4,100.0
+2025-01-01,Nursing,Ad hoc analysis,4,6.0,54.1,75.0
+2025-01-01,Nursing,Data quality,3,7.7,68.3,0.0
+2025-01-01,Nursing,Metric definition,2,6.0,49.8,0.0
+2025-01-01,Nursing,New view,2,7.5,62.3,0.0
+2025-01-01,Nursing,Training,1,14.0,48.1,100.0
+2025-01-01,Quality,Ad hoc analysis,1,6.0,86.0,0.0
+2025-01-01,Quality,Metric definition,1,10.0,56.3,0.0
+2025-01-01,Quality,New view,3,6.3,71.8,66.7
+2025-01-01,Quality,Training,3,4.0,61.9,66.7
+2025-01-01,Revenue Cycle,Ad hoc analysis,3,8.7,82.0,100.0
+2025-01-01,Revenue Cycle,Data quality,3,5.0,68.1,100.0
+2025-01-01,Revenue Cycle,Metric definition,2,10.0,79.7,50.0
+2025-01-01,Revenue Cycle,New view,2,6.0,60.4,100.0
+2025-01-01,Revenue Cycle,Training,1,6.0,81.0,100.0
+2025-02-01,Access,Ad hoc analysis,2,10.0,56.5,50.0
+2025-02-01,Access,Data quality,2,5.5,71.9,0.0
+2025-02-01,Access,Metric definition,1,11.0,50.2,0.0
+2025-02-01,Access,New view,6,6.5,62.3,66.7
+2025-02-01,Executive,Ad hoc analysis,2,6.5,69.9,0.0
+2025-02-01,Executive,Metric definition,2,8.5,75.8,50.0
+2025-02-01,Executive,Training,1,8.0,58.9,100.0
+2025-02-01,Finance,Data quality,4,8.0,62.2,50.0
+2025-02-01,Finance,New view,4,5.3,66.0,50.0
+2025-02-01,Finance,Training,2,4.0,52.7,50.0
+2025-02-01,Nursing,Ad hoc analysis,5,9.8,73.2,60.0
+2025-02-01,Nursing,Data quality,3,4.0,57.3,66.7
+2025-02-01,Nursing,Metric definition,1,7.0,73.2,100.0
+2025-02-01,Nursing,New view,3,8.7,60.0,66.7
+2025-02-01,Nursing,Training,1,6.0,41.5,0.0
+2025-02-01,Quality,Ad hoc analysis,4,5.5,67.2,75.0
+2025-02-01,Quality,Metric definition,2,8.0,68.8,0.0
+2025-02-01,Quality,New view,2,8.0,48.8,0.0
+2025-02-01,Quality,Training,3,6.0,56.0,33.3
+2025-02-01,Revenue Cycle,Ad hoc analysis,2,7.0,85.7,0.0
+2025-02-01,Revenue Cycle,Data quality,5,7.0,82.6,60.0
+2025-02-01,Revenue Cycle,Metric definition,1,10.0,98.0,0.0
+2025-02-01,Revenue Cycle,New view,1,4.0,94.9,100.0
+2025-03-01,Access,Ad hoc analysis,2,6.5,58.1,0.0
+2025-03-01,Access,Data quality,2,5.5,55.4,0.0
+2025-03-01,Access,Metric definition,2,9.0,53.4,50.0
+2025-03-01,Access,New view,1,11.0,94.2,0.0
+2025-03-01,Access,Training,1,5.0,95.1,100.0
+2025-03-01,Executive,Ad hoc analysis,2,5.5,95.1,50.0
+2025-03-01,Executive,Data quality,1,7.0,65.3,100.0
+2025-03-01,Executive,Metric definition,3,9.0,90.2,100.0
+2025-03-01,Executive,New view,2,7.0,62.1,50.0
+2025-03-01,Executive,Training,1,8.0,57.5,100.0
+2025-03-01,Finance,Data quality,1,9.0,44.8,0.0
+2025-03-01,Finance,Metric definition,2,9.0,62.7,0.0
+2025-03-01,Finance,New view,5,4.2,54.2,40.0
+2025-03-01,Finance,Training,1,9.0,66.3,100.0
+2025-03-01,Nursing,Ad hoc analysis,4,6.5,61.4,75.0
+2025-03-01,Nursing,Metric definition,1,10.0,77.3,0.0
+2025-03-01,Nursing,New view,2,7.0,68.1,100.0
+2025-03-01,Nursing,Training,1,11.0,69.3,100.0
+2025-03-01,Quality,Ad hoc analysis,1,11.0,71.4,100.0
+2025-03-01,Quality,Data quality,1,12.0,54.8,100.0
+2025-03-01,Quality,Metric definition,1,9.0,68.2,100.0
+2025-03-01,Quality,New view,3,9.0,73.1,33.3
+2025-03-01,Quality,Training,2,8.5,76.7,100.0
+2025-03-01,Revenue Cycle,Ad hoc analysis,4,5.3,84.1,50.0
+2025-03-01,Revenue Cycle,Data quality,6,6.8,78.1,33.3
+2025-03-01,Revenue Cycle,Metric definition,1,12.0,89.3,0.0
+2025-03-01,Revenue Cycle,New view,1,6.0,78.6,0.0
+2025-03-01,Revenue Cycle,Training,3,5.7,58.1,100.0
+2025-04-01,Access,Ad hoc analysis,3,9.0,50.7,100.0
+2025-04-01,Access,Data quality,1,8.0,63.7,0.0
+2025-04-01,Access,Metric definition,2,10.0,98.0,100.0
+2025-04-01,Access,New view,1,11.0,63.1,100.0
+2025-04-01,Access,Training,1,9.0,76.1,100.0
+2025-04-01,Executive,Ad hoc analysis,3,8.7,76.5,33.3
+2025-04-01,Executive,Metric definition,3,8.3,82.1,66.7
+2025-04-01,Executive,New view,1,6.0,74.7,0.0
+2025-04-01,Finance,Ad hoc analysis,5,7.0,65.4,60.0
+2025-04-01,Finance,Data quality,1,1.0,62.6,0.0
+2025-04-01,Finance,Metric definition,1,4.0,59.4,0.0
+2025-04-01,Finance,New view,2,6.0,70.9,100.0
+2025-04-01,Finance,Training,2,8.0,54.9,100.0
+2025-04-01,Nursing,Ad hoc analysis,7,6.7,73.5,71.4
+2025-04-01,Nursing,Metric definition,2,6.0,76.4,50.0
+2025-04-01,Nursing,New view,2,7.0,64.6,100.0
+2025-04-01,Quality,Ad hoc analysis,1,9.0,42.7,0.0
+2025-04-01,Quality,Data quality,2,8.5,71.0,0.0
+2025-04-01,Quality,Metric definition,2,6.5,49.8,50.0
+2025-04-01,Quality,New view,1,4.0,60.8,100.0
+2025-04-01,Quality,Training,1,7.0,53.6,100.0
+2025-04-01,Revenue Cycle,Ad hoc analysis,3,5.7,71.5,33.3
+2025-04-01,Revenue Cycle,New view,1,8.0,98.0,0.0
+2025-04-01,Revenue Cycle,Training,3,4.7,72.3,66.7
+2025-05-01,Access,Ad hoc analysis,1,5.0,56.9,100.0
+2025-05-01,Access,Data quality,1,11.0,74.0,100.0
+2025-05-01,Access,Metric definition,3,7.0,65.5,33.3
+2025-05-01,Access,New view,1,11.0,52.1,0.0
+2025-05-01,Access,Training,1,11.0,74.9,0.0
+2025-05-01,Executive,Ad hoc analysis,1,8.0,80.6,0.0
+2025-05-01,Executive,Data quality,1,10.0,77.3,0.0
+2025-05-01,Executive,Metric definition,1,5.0,49.4,100.0
+2025-05-01,Executive,New view,1,8.0,57.9,0.0
+2025-05-01,Executive,Training,2,4.5,84.8,50.0
+2025-05-01,Finance,Ad hoc analysis,3,5.7,66.1,0.0
+2025-05-01,Finance,Metric definition,2,8.0,67.5,50.0
+2025-05-01,Finance,New view,4,6.0,63.3,75.0
+2025-05-01,Finance,Training,1,8.0,24.3,0.0
+2025-05-01,Nursing,Ad hoc analysis,2,4.5,57.8,50.0
+2025-05-01,Nursing,Data quality,1,5.0,71.2,100.0
+2025-05-01,Nursing,Metric definition,2,8.5,75.4,100.0
+2025-05-01,Nursing,New view,3,9.0,75.9,66.7
+2025-05-01,Quality,Ad hoc analysis,5,6.4,56.3,80.0
+2025-05-01,Quality,Data quality,2,7.5,66.5,50.0
+2025-05-01,Quality,New view,2,5.0,65.7,100.0
+2025-05-01,Quality,Training,2,10.0,85.3,50.0
+2025-05-01,Revenue Cycle,Ad hoc analysis,2,2.5,48.9,50.0
+2025-05-01,Revenue Cycle,Data quality,1,1.0,67.5,0.0
+2025-05-01,Revenue Cycle,Metric definition,1,4.0,45.5,100.0
+2025-05-01,Revenue Cycle,Training,1,3.0,75.3,100.0
+2025-06-01,Access,Training,2,4.5,77.2,50.0
+2025-06-01,Executive,Ad hoc analysis,2,9.0,84.5,50.0
+2025-06-01,Executive,Metric definition,1,5.0,87.9,100.0
+2025-06-01,Executive,Training,1,6.0,66.0,100.0
+2025-06-01,Finance,Ad hoc analysis,2,11.0,41.1,50.0
+2025-06-01,Finance,Data quality,2,7.0,74.6,100.0
+2025-06-01,Finance,New view,2,4.5,62.6,100.0
+2025-06-01,Finance,Training,2,5.5,64.6,50.0
+2025-06-01,Nursing,Ad hoc analysis,7,6.9,70.4,71.4
+2025-06-01,Nursing,Data quality,1,7.0,78.0,100.0
+2025-06-01,Nursing,New view,1,5.0,55.8,100.0
+2025-06-01,Nursing,Training,1,3.0,79.3,100.0
+2025-06-01,Quality,Data quality,3,7.7,62.4,33.3
+2025-06-01,Quality,Metric definition,3,10.3,85.9,66.7
+2025-06-01,Revenue Cycle,Ad hoc analysis,4,8.5,56.6,50.0
+2025-06-01,Revenue Cycle,Data quality,1,7.0,83.0,100.0
+2025-06-01,Revenue Cycle,Metric definition,3,6.0,65.0,66.7
+2025-06-01,Revenue Cycle,New view,2,5.0,76.8,100.0
+2025-06-01,Revenue Cycle,Training,1,4.0,74.3,0.0
+2025-07-01,Access,Ad hoc analysis,1,7.0,83.2,100.0
+2025-07-01,Access,Data quality,3,9.3,69.3,33.3
+2025-07-01,Access,Metric definition,3,4.7,60.9,100.0
+2025-07-01,Access,New view,1,5.0,35.7,0.0
+2025-07-01,Access,Training,2,4.0,91.2,100.0
+2025-07-01,Executive,Data quality,1,11.0,59.0,0.0
+2025-07-01,Executive,New view,2,7.5,54.4,100.0
+2025-07-01,Executive,Training,1,5.0,76.6,100.0
+2025-07-01,Finance,Ad hoc analysis,6,8.5,68.8,100.0
+2025-07-01,Finance,Metric definition,2,9.0,85.8,50.0
+2025-07-01,Finance,New view,1,11.0,49.1,100.0
+2025-07-01,Finance,Training,3,6.3,51.0,66.7
+2025-07-01,Nursing,Ad hoc analysis,4,3.8,55.2,75.0
+2025-07-01,Nursing,Data quality,3,5.0,61.9,33.3
+2025-07-01,Nursing,Metric definition,1,16.0,83.8,100.0
+2025-07-01,Nursing,New view,4,6.5,69.7,50.0
+2025-07-01,Nursing,Training,2,10.0,45.9,50.0
+2025-07-01,Quality,Ad hoc analysis,2,8.0,62.6,50.0
+2025-07-01,Quality,Metric definition,1,9.0,66.1,0.0
+2025-07-01,Quality,New view,2,7.5,68.8,50.0
+2025-07-01,Quality,Training,1,2.0,85.0,0.0
+2025-07-01,Revenue Cycle,New view,6,6.8,79.6,50.0
+2025-07-01,Revenue Cycle,Training,1,11.0,58.9,100.0
+2025-08-01,Access,Ad hoc analysis,3,7.7,69.9,0.0
+2025-08-01,Access,Data quality,2,5.5,52.6,0.0
+2025-08-01,Access,Metric definition,2,11.5,67.7,50.0
+2025-08-01,Access,New view,2,8.5,61.2,100.0
+2025-08-01,Access,Training,1,11.0,98.0,100.0
+2025-08-01,Executive,Ad hoc analysis,3,8.3,79.5,0.0
+2025-08-01,Executive,New view,1,8.0,74.6,100.0
+2025-08-01,Finance,Ad hoc analysis,5,9.2,64.4,40.0
+2025-08-01,Finance,Data quality,2,8.0,60.4,0.0
+2025-08-01,Finance,New view,2,10.5,69.3,50.0
+2025-08-01,Finance,Training,3,4.3,55.8,66.7
+2025-08-01,Nursing,Ad hoc analysis,3,5.7,71.4,100.0
+2025-08-01,Nursing,Data quality,2,9.5,57.0,100.0
+2025-08-01,Nursing,New view,2,9.5,63.7,50.0
+2025-08-01,Nursing,Training,4,5.8,59.0,75.0
+2025-08-01,Quality,Ad hoc analysis,3,9.0,60.7,0.0
+2025-08-01,Quality,Data quality,1,6.0,64.0,100.0
+2025-08-01,Quality,Training,1,5.0,38.9,100.0
+2025-08-01,Revenue Cycle,Ad hoc analysis,1,6.0,98.0,100.0
+2025-08-01,Revenue Cycle,Data quality,1,5.0,73.1,0.0
+2025-08-01,Revenue Cycle,Metric definition,2,11.5,81.3,50.0
+2025-08-01,Revenue Cycle,New view,3,8.3,82.8,0.0
+2025-08-01,Revenue Cycle,Training,1,3.0,93.3,100.0
+2025-09-01,Access,Ad hoc analysis,1,8.0,62.4,0.0
+2025-09-01,Access,New view,1,11.0,52.3,0.0
+2025-09-01,Executive,Ad hoc analysis,3,5.7,70.5,66.7
+2025-09-01,Executive,Data quality,1,5.0,64.2,0.0
+2025-09-01,Executive,Training,2,4.0,57.3,100.0
+2025-09-01,Finance,Ad hoc analysis,6,6.3,58.4,83.3
+2025-09-01,Finance,Metric definition,1,9.0,56.2,100.0
+2025-09-01,Finance,New view,2,4.5,75.1,50.0
+2025-09-01,Finance,Training,2,6.0,48.2,100.0
+2025-09-01,Nursing,Ad hoc analysis,5,7.0,72.7,20.0
+2025-09-01,Nursing,Metric definition,1,7.0,98.0,100.0
+2025-09-01,Nursing,New view,3,5.7,58.3,66.7
+2025-09-01,Nursing,Training,2,6.0,66.7,50.0
+2025-09-01,Quality,Ad hoc analysis,3,6.0,53.3,66.7
+2025-09-01,Quality,Data quality,2,4.0,69.9,50.0
+2025-09-01,Quality,Metric definition,1,11.0,54.8,100.0
+2025-09-01,Quality,New view,4,8.5,56.6,50.0
+2025-09-01,Quality,Training,2,4.5,75.0,100.0
+2025-09-01,Revenue Cycle,Ad hoc analysis,3,6.3,64.7,66.7
+2025-09-01,Revenue Cycle,Data quality,1,9.0,64.6,0.0
+2025-09-01,Revenue Cycle,New view,1,8.0,73.5,0.0
+2025-09-01,Revenue Cycle,Training,1,6.0,75.8,0.0
+2025-10-01,Access,Ad hoc analysis,5,8.6,79.1,40.0
+2025-10-01,Access,Data quality,1,10.0,65.1,100.0
+2025-10-01,Access,Metric definition,4,4.8,74.3,50.0
+2025-10-01,Access,New view,2,6.5,69.7,100.0
+2025-10-01,Executive,Ad hoc analysis,2,8.5,83.7,50.0
+2025-10-01,Executive,Data quality,2,7.0,74.4,50.0
+2025-10-01,Executive,New view,2,9.0,98.0,50.0
+2025-10-01,Executive,Training,2,6.5,72.8,0.0
+2025-10-01,Finance,Ad hoc analysis,4,6.8,47.6,50.0
+2025-10-01,Finance,Data quality,2,7.0,76.6,50.0
+2025-10-01,Finance,Metric definition,2,6.5,59.3,0.0
+2025-10-01,Finance,New view,2,4.0,72.8,100.0
+2025-10-01,Finance,Training,1,9.0,79.6,100.0
+2025-10-01,Nursing,Ad hoc analysis,5,7.4,57.7,40.0
+2025-10-01,Nursing,New view,5,4.6,63.1,20.0
+2025-10-01,Quality,Ad hoc analysis,1,8.0,50.8,0.0
+2025-10-01,Quality,Data quality,3,3.3,75.7,66.7
+2025-10-01,Quality,Metric definition,4,6.0,71.3,50.0
+2025-10-01,Quality,New view,2,5.0,59.7,50.0
+2025-10-01,Revenue Cycle,Ad hoc analysis,3,11.3,80.0,100.0
+2025-10-01,Revenue Cycle,Data quality,1,7.0,91.7,100.0
+2025-10-01,Revenue Cycle,Metric definition,1,5.0,85.6,0.0
+2025-10-01,Revenue Cycle,New view,1,11.0,72.9,0.0
+2025-10-01,Revenue Cycle,Training,2,3.0,72.4,100.0
+2025-11-01,Access,Ad hoc analysis,4,7.5,64.6,50.0
+2025-11-01,Access,Data quality,3,8.0,61.7,66.7
+2025-11-01,Access,New view,3,6.3,60.3,66.7
+2025-11-01,Access,Training,2,5.5,65.7,100.0
+2025-11-01,Executive,Ad hoc analysis,1,9.0,66.7,0.0
+2025-11-01,Executive,Training,1,9.0,57.2,100.0
+2025-11-01,Finance,Ad hoc analysis,5,9.4,68.4,60.0
+2025-11-01,Finance,Metric definition,4,7.5,64.6,50.0
+2025-11-01,Finance,New view,4,4.8,52.2,100.0
+2025-11-01,Finance,Training,2,3.5,64.3,50.0
+2025-11-01,Nursing,Training,2,3.5,74.2,100.0
+2025-11-01,Quality,Ad hoc analysis,3,7.7,53.4,66.7
+2025-11-01,Quality,Data quality,2,6.0,52.0,0.0
+2025-11-01,Quality,Metric definition,1,4.0,38.1,0.0
+2025-11-01,Quality,New view,3,10.3,49.4,100.0
+2025-11-01,Quality,Training,3,4.3,55.4,66.7
+2025-11-01,Revenue Cycle,Ad hoc analysis,3,7.0,76.0,0.0
+2025-11-01,Revenue Cycle,Data quality,1,3.0,93.8,100.0
+2025-11-01,Revenue Cycle,Metric definition,2,7.5,84.2,50.0
+2025-11-01,Revenue Cycle,New view,4,7.8,74.5,0.0
+2025-11-01,Revenue Cycle,Training,2,5.5,53.6,50.0
+2025-12-01,Access,Ad hoc analysis,3,5.7,51.8,66.7
+2025-12-01,Access,Data quality,1,5.0,64.3,100.0
+2025-12-01,Access,Metric definition,2,5.5,70.7,100.0
+2025-12-01,Access,Training,2,3.0,37.3,100.0
+2025-12-01,Executive,Ad hoc analysis,1,10.0,60.9,100.0
+2025-12-01,Executive,New view,1,5.0,78.3,100.0
+2025-12-01,Executive,Training,1,3.0,90.9,100.0
+2025-12-01,Finance,Ad hoc analysis,3,6.0,65.9,0.0
+2025-12-01,Finance,Data quality,1,8.0,87.2,0.0
+2025-12-01,Nursing,Ad hoc analysis,4,6.3,68.5,50.0
+2025-12-01,Nursing,Data quality,1,3.0,50.9,0.0
+2025-12-01,Nursing,Metric definition,1,12.0,61.7,100.0
+2025-12-01,Nursing,New view,1,8.0,44.3,100.0
+2025-12-01,Nursing,Training,1,4.0,98.0,100.0
+2025-12-01,Quality,Ad hoc analysis,1,9.0,66.2,0.0
+2025-12-01,Quality,Data quality,1,10.0,46.1,0.0
+2025-12-01,Quality,Metric definition,3,5.7,69.3,66.7
+2025-12-01,Quality,New view,3,9.0,58.7,66.7
+2025-12-01,Revenue Cycle,Ad hoc analysis,5,7.2,62.7,60.0
+2025-12-01,Revenue Cycle,Metric definition,1,3.0,91.3,100.0
+2025-12-01,Revenue Cycle,New view,1,10.0,62.8,100.0
+2025-12-01,Revenue Cycle,Training,2,8.0,71.5,50.0

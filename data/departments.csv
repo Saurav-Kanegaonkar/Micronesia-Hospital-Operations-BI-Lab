@@ -1,0 +1,7 @@
+department_id,department,service_line,bed_capacity
+ED,Emergency Department,Emergency,18
+MED,Medical Surgical,Inpatient,42
+ICU,Intensive Care,Critical Care,12
+OPC,Outpatient Clinic,Ambulatory,0
+IMG,Imaging,Diagnostics,0
+CARD,Cardiology,Specialty,8

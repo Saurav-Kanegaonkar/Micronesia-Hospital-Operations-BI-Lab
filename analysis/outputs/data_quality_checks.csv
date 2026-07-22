@@ -1,0 +1,6 @@
+check_name,issue_count
+encounters_missing_department,0
+claims_missing_encounter,0
+negative_financial_values,0
+invalid_appointment_status,0
+occupancy_above_110_pct,0
